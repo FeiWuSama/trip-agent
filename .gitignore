@@ -1,4 +1,8 @@
 HELP.md
+.gitattributes
+mvnw.cmd
+mvnw
+test/
 tmp/
 target/
 application-local.yml
