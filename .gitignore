@@ -1,7 +1,7 @@
 HELP.md
 .gitattributes
-mvnw.cmd
-mvnw
+./mvnw.cmd
+./mvnw
 test/
 tmp/
 target/
