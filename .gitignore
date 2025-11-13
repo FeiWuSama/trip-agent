@@ -2,9 +2,8 @@ HELP.md
 .gitattributes
 ./mvnw.cmd
 ./mvnw
-test/
 tmp/
-target/
+src/test/**
 application-local.yml
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/

@@ -19,11 +19,17 @@ springdoc:
     - group: 'default'
       paths-to-match: '/**'
       packages-to-scan: com.feiwu.tripagent.controller
+
 # knife4j
 knife4j:
   enable: true
   setting:
     language: zh_cn
+
+# searchApi
+search-api:
+  api-key: 你的 API Key
+
 
 
 
