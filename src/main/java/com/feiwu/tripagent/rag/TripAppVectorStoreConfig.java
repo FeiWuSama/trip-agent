@@ -15,14 +15,20 @@ public class TripAppVectorStoreConfig {
 
     @Resource
     private TripAppDocumentLoader tripAppDocumentLoader;
-    
+
+    @Resource
+    private MyKeywordEnricher myKeyWordEnricher;
+
     @Bean
     VectorStore loveAppVectorStore(EmbeddingModel dashscopeEmbeddingModel) {
         SimpleVectorStore simpleVectorStore = SimpleVectorStore.builder(dashscopeEmbeddingModel)
                 .build();
         // 加载文档
         List<Document> documents = tripAppDocumentLoader.loadMarkdowns();
-        simpleVectorStore.add(documents);
+        // 自动补充关键词元信息
+        List<Document> enrichedDocuments = myKeyWordEnricher.enrichDocuments(documents);
+        simpleVectorStore.add(enrichedDocuments);
         return simpleVectorStore;
     }
+
 }
