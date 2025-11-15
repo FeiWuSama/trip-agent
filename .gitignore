@@ -9,6 +9,8 @@ application-local.yml
 !**/src/main/**/target/
 !**/src/test/**/target/
 target/
+image-search-mcp-server/src/main/resources/application-sse.yml
+image-search-mcp-server/src/main/resources/application-stdio.yml
 
 ### STS ###
 .apt_generated
